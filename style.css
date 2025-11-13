@@ -1,0 +1,222 @@
+/* 🌈 Global Styles */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+  background: linear-gradient(135deg, #ff4d00, #ff8c00, #ffb300);
+  background-size: 400% 400%;
+  animation: gradientShift 10s ease infinite;
+  text-align: center;
+  scroll-behavior: smooth;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 🔥 Header */
+header {
+  background: rgba(0,0,0,0.7);
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(255,255,255,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+  color: #ffdd99;
+  animation: fadeInDown 2s;
+}
+
+header p {
+  margin: 5px 0 15px;
+  color: #ffe;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffdd99;
+}
+
+@keyframes fadeInDown {
+  from { transform: translateY(-30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* 🍕 Promo Section */
+#promo {
+  padding: 50px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.promo-bg {
+  background: url('IMAGE/promo.png') center/cover no-repeat;
+  filter: blur(10px) brightness(0.6);
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: -1;
+}
+
+.promo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.pizza-box {
+  position: relative;
+  width: 220px;
+  margin: 20px;
+}
+
+.pizza-box img {
+  width: 100%;
+  animation: spin 6s linear infinite;
+  filter: drop-shadow(0 0 20px rgba(255,255,255,0.4));
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Efek Uap Panas */
+.steam, .steam.delay {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  width: 10px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.5);
+  animation: steamRise 3s infinite ease-in-out;
+  transform: translateX(-50%);
+}
+
+.steam.delay { animation-delay: 1.5s; }
+
+@keyframes steamRise {
+  0% { transform: translate(-50%, 0) scale(0.8); opacity: 0.8; }
+  100% { transform: translate(-50%, -60px) scale(1.5); opacity: 0; }
+}
+
+/* 📋 Menu */
+#menu {
+  padding: 50px 20px;
+  background: rgba(0,0,0,0.6);
+  border-radius: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 800px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #ffffff;
+}
+
+th {
+  background: #ff7a00;
+  color: #000000;
+  padding: 12px;
+}
+
+td {
+  border: 1px solid #ff9c33;
+  padding: 10px;
+}
+
+/* 🧾 Form Pemesanan */
+form {
+  background: rgba(255,255,255,0.1);
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: left;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+form label {
+  display: block;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+form input, form select, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #fff8f0;
+}
+
+.toppings, .jenis {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+  flex-wrap: wrap;
+}
+
+form button {
+  background: #ff4d00;
+  color: #000000;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #ff6600;
+  transform: scale(1.05);
+}
+
+/* 📞 Kontak */
+#contact {
+  padding: 40px 20px;
+}
+
+#contact p {
+  background: rgba(255,255,255,0.15);
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin: 8px;
+}
+
+#contact a {
+  color: #ffdd99;
+  text-decoration: none;
+}
+
+/* ⚙️ Footer */
+footer {
+  background: rgba(0,0,0,0.8);
+  color: #ffcc80;
+  padding: 15px;
+  font-size: 14px;
+}

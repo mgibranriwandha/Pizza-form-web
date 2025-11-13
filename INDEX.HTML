@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan Pizza Mantap</title>
+    <link rel="shortcut icon" href="IMAGE/pizza.png.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>🍕 Pizza Mantap</h1>
+        <p><i>Lezat, hangat, dan cepat sampai ke rumah Anda!</i></p>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#order">Pesan Sekarang</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- Section: Promo -->
+    <section id="promo">
+        <div class="promo-bg"></div>
+        <h2>🔥 Promo Hari Ini 🔥</h2>
+        <div class="promo-container">
+            <div class="pizza-box">
+                <div class="steam"></div>
+                <div class="steam delay"></div>
+                <img src="IMAGE/pizza.png.png" alt="Pizza Lezat">
+            </div>
+            <p><mark>Diskon 30%</mark> untuk semua pizza ukuran besar!</p>
+        </div>
+        <ul>
+            <li>Rotinya empuk dan gurih</li>
+            <li>Harga bersahabat</li>
+            <li>Rempah asli Italia</li>
+        </ul>
+    </section>
+
+    <!-- Section: Menu -->
+    <section id="menu">
+        <h2>🍽 Menu Pizza</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama</th>
+                    <th>Ukuran</th>
+                    <th>Harga</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Pepperoni</td>
+                    <td>Kecil</td>
+                    <td>Rp 35.000</td>
+                </tr>
+                <tr>
+                    <td>Vegetarian</td>
+                    <td>Sedang</td>
+                    <td>Rp 50.000</td>
+                </tr>
+                <tr>
+                    <td>BBQ Chicken</td>
+                    <td>Besar</td>
+                    <td>Rp 70.000</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Section: Pemesanan -->
+    <section id="order">
+        <h2>📝 Formulir Pemesanan</h2>
+        <form action="#" method="post">
+            <label for="nama">Nama:</label>
+            <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="contoh@email.com" required>
+
+            <label for="ukuran">Ukuran Pizza:</label>
+            <select id="ukuran" name="ukuran">
+                <option value="kecil">Kecil</option>
+                <option value="sedang">Sedang</option>
+                <option value="besar">Besar</option>
+            </select>
+
+            <label>Pilih Topping:</label>
+            <div class="toppings">
+                <label><input type="checkbox" value="keju"> Keju</label>
+                <label><input type="checkbox" value="jamur"> Jamur</label>
+                <label><input type="checkbox" value="daging"> Daging</label>
+            </div>
+
+            <label>Pilih Jenis Pizza:</label>
+            <div class="jenis">
+                <label><input type="radio" name="jenis" value="Pepperoni"> Pepperoni</label>
+                <label><input type="radio" name="jenis" value="Vegetarian"> Vegetarian</label>
+                <label><input type="radio" name="jenis" value="BBQ Chicken"> BBQ Chicken</label>
+            </div>
+
+            <label for="catatan">Catatan Tambahan:</label>
+            <textarea id="catatan" rows="4" placeholder="Contoh: Tanpa sambal."></textarea>
+
+            <button type="submit">Pesan Sekarang</button>
+        </form>
+    </section>
+
+    <!-- Section: Kontak -->
+    <section id="contact">
+        <h2>📞 Kontak Kami</h2>
+        <p>📍 Jl. Pizza No.1, Jambi</p>
+        <p>📱 <b>0822-7921-6287</b></p>
+        <p>✉️ <a href="mailto:info@pizzamantap.com">info@pizzamantap.com</a></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Pizza Mantap. All rights reserved.</p>
+    </footer>
+</body>
+</html>
